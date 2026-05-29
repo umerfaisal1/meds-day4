@@ -9,6 +9,7 @@ always_comb begin
     case (alu_sel)
 
         3'b000: result = A << B[4:0]; // Shift Left Logical
+        3'b001: result = A - B;
 
         default: result = 32'b0;
 
